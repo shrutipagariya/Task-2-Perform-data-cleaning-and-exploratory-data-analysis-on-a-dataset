@@ -1,0 +1,2 @@
+# Task-2-Perform-data-cleaning-and-exploratory-data-analysis-on-a-dataset
+TASK 02 is a foundational data science exercise focused on data cleaning and exploratory data analysis (EDA). Using a dataset like the Titanic dataset from Kaggle, the task encourages identifying relationships between variables, spotting trends, and uncovering patterns. It’s perfect for practicing real-world data wrangling and gaining knowledge
